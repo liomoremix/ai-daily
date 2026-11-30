@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "id": "future-of-work",
+  "category": "趋势",
+  "series": "工作方式",
+  "subject": "展望未来的工作模式",
+  "title": "展望未来的工作模式",
+  "hook": "当 AI 能接下一件事，顺着流程做几步，还能在遇到例外时把它交回人手，一天的工作会怎么变？从一张交付延期单，看公司怎样重排分工、人怎样保有判断和决定权。",
+  "read_minutes": 13,
+  "sources": [
+    {
+      "title": "李彦宏在百度世界 2026 的演讲实录（现场速记）",
+      "url": "https://finance.sina.com.cn/hy/hyjz/2026-11-12/doc-iniymwrc1218403.shtml"
+    },
+    {
+      "title": "DeepSeek Harness 团队《Super-agent 设计探索》（中文文章整理，附原文入口）",
+      "url": "https://vigenz.com/posts/deepseek-superagent-zh-full/"
+    },
+    {
+      "title": "DeepSeek 官方 Super-agent 公开原型（含与设计文章的差异说明）",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+    },
+    {
+      "title": "Google DeepMind：通用人工智能的能力级别框架",
+      "url": "https://deepmind.google/research/publications/66938/"
+    },
+    {
+      "title": "OpenAI：让更多人从先进人工智能受益的计划",
+      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan/"
+    },
+    {
+      "title": "Anthropic 联合创始人达里奥·阿莫代：强大人工智能的风险与转型",
+      "url": "https://darioamodei.com/essay/the-adolescence-of-technology"
+    },
+    {
+      "title": "Anthropic：58 家企业客户如何使用人工智能（2026 年 11 月访谈）",
+      "url": "https://www.anthropic.com/research/working-with-ai"
+    },
+    {
+      "title": "Google Research：为科学家设计的人工智能研究助手",
+      "url": "https://blog.google/feed/google-research-ai-co-scientist/"
+    },
+    {
+      "title": "微软：本公司怎样用人工智能重设计流程",
+      "url": "https://blogs.microsoft.com/blog/2026/09/17/what-weve-learned-from-microsofts-own-ai-transformation/"
+    },
+    {
+      "title": "阿里巴巴：吴泳铭 2026 年云栖大会演讲",
+      "url": "https://home.alibabagroup.com/en-US/document-2039431633571938304"
+    },
+    {
+      "title": "Meta：个人超级智能与未来工作设想",
+      "url": "https://about.fb.com/news/2026/08/the-future-is-for-everyone/"
+    },
+    {
+      "title": "国际劳工组织：生成式人工智能与岗位潜在影响研究",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+    },
+    {
+      "title": "OpenAI：智能时代的产业政策讨论稿（含缩短工时试点）",
+      "url": "https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf"
+    }
+  ],
+  "cards": 12
+}
