@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>展望未来的工作模式 · AI每日一识</title>
-<meta name="description" content="当 AI 能接手的不只是一段文案，而是一项持续推进的工作，公司的分工会怎么变？一起看智能组织、超级智能体和 AGI 如何改变工作，以及决定权和效率收益该归谁。">
+<meta name="description" content="当人工智能开始跟进整件工作，谁来分派任务，谁来做决定？从百度的智能组织和 DeepSeek 的超级智能体出发，看看公司怎样重新分工，普通人的工作会怎么变。">
 <style>
 :root{color-scheme:light;--ink:#202947;--soft:#526179;--paper:#f7f7f3;--lift:#fffefa;--line:#d8dfe5;--blue:#343f8c;--active:#3d4ba5;--tint:#edf0fb;--gold:#f4cd87}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
@@ -16,8 +16,6 @@ a{color:#344697;text-underline-offset:.22em}a:hover{text-decoration-thickness:2p
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:34px;align-items:center;padding-top:37px}.hero-art{display:block;width:100%;max-width:438px;justify-self:end}
 .hero h1{font-size:clamp(2.65rem,5.1vw,4.8rem);line-height:1.14;margin:0;letter-spacing:.02em;font-weight:780}
 .hero h1 span{display:block}.hero-grid p{line-height:1.76;color:#e3e7f6;font-size:clamp(1rem,1.7vw,1.2rem);margin:20px 0 0;max-width:30em}
-.hero-meta{margin:24px 0 0;display:flex;gap:11px;align-items:center;color:#f6d699;font-size:.84rem;font-weight:650;letter-spacing:.07em}
-.hero-meta i{display:inline-block;width:18px;height:2px;background:#f6d699}
 .shell{width:min(1110px,100% - 64px);margin:0 auto;display:grid;grid-template-columns:150px minmax(0,790px);gap:48px;justify-content:center;padding:50px 0 64px}
 nav{position:sticky;top:24px;height:max-content;border-top:1px solid #afbac9;padding-top:14px}
 .nav-title{margin:0 0 7px;font-size:.83rem;font-weight:700;color:#465474;letter-spacing:.12em}
@@ -55,7 +53,7 @@ footer{margin-top:24px;padding:12px 0 0;border-top:1px solid #bfc7d3;scroll-marg
 summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#31427e}footer ol{padding-left:1.6em}footer li{margin:8px 0;line-height:1.6;font-size:.94rem}footer a{overflow-wrap:anywhere}
 .footer-note{color:#536178;font-size:.86rem;line-height:1.6}
 @media(max-width:940px){.shell{gap:28px;grid-template-columns:118px minmax(0,710px)}}
-@media(max-width:720px){.hero-inner,.shell{width:calc(100% - 36px)}.hero-inner{padding:26px 0 30px}.mast{padding-bottom:12px}.hero-grid{grid-template-columns:1fr;gap:18px;padding-top:25px}.hero-art{max-width:340px;justify-self:start}.hero-grid p{margin-top:13px}.hero-meta{margin-top:15px}.shell{display:block;padding:21px 0 44px}nav{position:static;display:flex;flex-wrap:wrap;column-gap:14px;row-gap:1px;margin-bottom:19px;padding:0 0 7px;border-top:0;border-bottom:1px solid #bdc5d5}.nav-title{display:none}nav a{padding:6px 0}.card{margin-bottom:15px}.card p,.reflection p,.principles{font-size:1rem}}
+@media(max-width:720px){.hero-inner,.shell{width:calc(100% - 36px)}.hero-inner{padding:26px 0 30px}.mast{padding-bottom:12px}.hero-grid{grid-template-columns:1fr;gap:18px;padding-top:25px}.hero-art{max-width:340px;justify-self:start}.hero-grid p{margin-top:13px}.shell{display:block;padding:21px 0 44px}nav{position:static;display:flex;flex-wrap:wrap;column-gap:14px;row-gap:1px;margin-bottom:19px;padding:0 0 7px;border-top:0;border-bottom:1px solid #bdc5d5}.nav-title{display:none}nav a{padding:6px 0}.card{margin-bottom:15px}.card p,.reflection p,.principles{font-size:1rem}}
 @media(max-width:400px){.hero-inner,.shell{width:calc(100% - 28px)}.card{padding:17px}.lab{padding:11px}.hero h1{font-size:2.45rem}.hero-art{max-width:320px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -65,7 +63,7 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
   <div class="hero-inner">
     <div class="mast"><strong>AI每日一识</strong><time datetime="2026-12-01">2026 年 12 月 1 日</time></div>
     <div class="hero-grid">
-      <div><h1><span>展望未来的</span><span>工作模式</span></h1><p>当 AI 能接手的不只是一段文案，而是一项持续推进的工作，公司的分工会怎么变？一起看智能组织、超级智能体和 AGI 如何改变工作，以及决定权和效率收益该归谁。</p><div class="hero-meta"><i aria-hidden="true"></i>约 8 分钟 · 4 个可操作图解</div></div>
+      <div><h1><span>展望未来的</span><span>工作模式</span></h1><p>当人工智能开始跟进整件工作，谁来分派任务，谁来做决定？从百度的智能组织和 DeepSeek 的超级智能体出发，看看公司怎样重新分工，普通人的工作会怎么变。</p></div>
       <svg class="hero-art" viewBox="0 0 400 268" role="img" aria-label="人设定目标和授权，AI 查找和执行，团队依据结果改进流程">
 <rect x="1" y="1" width="398" height="266" rx="16" fill="#242e55" stroke="#7681ac"/>
 <path d="M34 39H366" stroke="#68759e" stroke-width="1"/>
@@ -86,7 +84,7 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
   <a href="#c1">工作怎么变</a>
   <a href="#c2">公司怎么改</a>
   <a href="#c3">AI 怎么接事</a>
-  <a href="#c5">AGI 愿景</a>
+  <a href="#c5">通用人工智能</a>
   <a href="#c7">跟我有什么关系</a>
   <a href="#sources">资料出处</a>
 </nav>
@@ -94,18 +92,18 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 <section class="card" id="c1" aria-labelledby="heading1">
   <div class="label"><span>01</span>分工</div>
   <h2 id="heading1">未来的工作，先变的是分工</h2>
-  <p>今天，你可以请 AI 起草一份报告。下一步，部门可能把一整项任务交给它跟进：找资料、推进几步、记录进度，遇到例外时请人决定。能这样办事的软件，通常叫作<strong>智能体</strong>。</p>
-<p>比如订单要延期，AI 可以先核对库存、拟出备选方案，负责人再决定怎么和客户谈。变化发生在工作分配上：原来由人串起的几个环节，现在可以由 AI 接手，而目标、权限和验收要由团队事先说清楚。</p>
-  
-</section>
+  <p>今天，你可以请人工智能（AI）帮你起草一份报告。点击发送，它给你一份草稿，这次问答就结束了。在有权限的情况下，AI 还可以打开工作系统查资料、记录进度，再根据结果决定下一步。能这样接过目标、调用工具办事的程序，通常叫作<strong>智能体</strong>。</p>
+<p>比如订单可能延期，过去得有人在库存表、工作群和订单系统之间来回核对。现在可以让 AI 先查库存、整理能否分批交付，再由负责人决定怎么和客户谈。<strong>工作方式的变化在于：过去由人把每一步串起来，现在人可以交出其中几步，在关键时刻接手。</strong></p>
+  </section>
 <section class="card" id="c2" aria-labelledby="heading2">
   <div class="label"><span>02</span>智能组织</div>
   <h2 id="heading2">百度：公司怎么围绕任务重新分工？</h2>
-  <p>11 月 12 日，李彦宏在百度世界 2026 大会上把 AI 比作电力，把<strong>智能组织</strong>比作重设计的厂房。让每个同事工作快一点，只解决了局部。在公司层面，结果通常还取决于资料能不能共享、部门怎么交接、谁对最终结果负责。他提出了三个做法。<sup>[1]</sup></p>
+  <p>11 月 12 日，李彦宏在百度世界 2026 大会上把 AI 比作电力，把<strong>智能组织</strong>比作重新设计的厂房。想想一条要三个部门接力的流程：即使每个部门用了 AI、回得更快，两个部门用的资料版本不同，第三个部门还是得重新核对。个人省了时间，整件事未必更快。</p>
+<p>李彦宏所谓的智能组织，就是把人、AI、资料和审批重新安排在同一项任务里，让大家看的是同一个目标、同一份进度。演讲提出了三条原则。<sup>[1]</sup></p>
 <ol class="principles">
-<li><strong>打破岗位边界。</strong>围绕一件要交付的事配人和 AI。能并行的任务一起做，仍让每个关键判断有负责人。李彦宏把未来岗位概括为创造新东西的 Builder 和建立人与人信任的 Seller。这是对分工的设想，同一个人可以兼做两种工作。</li>
-<li><strong>沉淀隐性知识。</strong>把只在老同事脑子里的经验，写成可查的判断标准，说明适用条件、例外和维护人。新人和 AI 都可以用，规则过期也有人改。</li>
-<li><strong>设计流程闭环。</strong>工作做完后，查结果是否达到目标，再据此修流程。只统计回复速度，系统就可能越来越擅长快速回复，却没解决问题。</li>
+<li><strong>打破岗位边界。</strong>先问「这件事要交付什么」，再请合适的人和 AI 一起做。能同时开展的工作就并行，每个关键判断仍有负责人。李彦宏还用「创造者」（Builder）和「连接者」（Seller）概括两类工作：一个做出新东西，一个和人沟通、建立信任。同一个人可以兼做两类工作。</li>
+<li><strong>沉淀隐性知识。</strong>老同事知道什么时候能照常处理，什么时候必须停下来查。这种没写下来的经验叫作隐性知识。把判断条件、例外和维护人写进团队资料，新人与 AI 才能照着查，规则过期也有人改。</li>
+<li><strong>设计流程闭环。</strong>先定目标，做完查结果，再按结果修正下一轮。比如把「是否解决问题」也算进去，只统计回复速度，容易得到一堆很快发出的「正在处理」。</li>
 </ol>
   <figure class="lab" data-demo="loop" data-state="0">
   <h3>做完一轮，下一轮怎么改？</h3><p class="instruction">切换考核条件，观察流程在哪里结束。</p>
@@ -118,9 +116,9 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 <section class="card" id="c3" aria-labelledby="heading3">
   <div class="label"><span>03</span>超级智能体</div>
   <h2 id="heading3">DeepSeek：AI 怎么接住一件长任务？</h2>
-  <p>DeepSeek Harness 团队在 11 月发布的《Super-agent 设计探索》里，把同一个助手拆成两层。<strong>接单台</strong>跟人沟通、判断新消息属于哪件事。<strong>办事员</strong>各自推进任务，单独记下进度和依据。一件事尚未完成，接单台仍可以接下一件事。<sup>[2–3]</sup></p>
-<p>这套设计想解决四件事：换一个工作入口还能继续，同一时间能推进多件事，遇到授权范围内的信号能主动处理，发生中断后还能恢复。能不能接着做，靠系统留下任务状态，并确认上一步有没有真的执行。<sup>[2–3]</sup></p>
-<p>公开原型针对一个代码仓库的协作，设计文章中的部分方向还未在其中实现。百度关心怎样组织人和任务，DeepSeek 关心 AI 在这个组织里怎样持续办事。两者解决的是不同层面的问题。<sup>[2–3]</sup></p>
+  <p>一件事做几个小时，中间可能换人、补材料、改要求。DeepSeek Harness 团队在 11 月的《Super-agent 设计探索》中提出，把用户眼里的一个助手，拆成<strong>接单台</strong>和多个<strong>办事员</strong>。接单台收消息、分派工作；办事员各做各的任务。有人来问新问题时，原任务不用因为聊天打断而停下来。<sup>[2–3]</sup></p>
+<p>关键是每件事都有自己的任务记录，里面写着目标、目前进度和已经用过的资料。原对话里收到一条新要求，系统可以送到对应任务；换个入口时，也需要有线索能把消息和同一任务对上。机器重启后，保存下来的记录能帮它找到上次停在哪里。若上次已经发过消息或改过订单，还得先核实，避免再做一遍。<sup>[2–3]</sup></p>
+<p>这就是文章里的「超级智能体」想做好的事：跨入口接续、同时办几件事、碰到合适的信号主动行动、中断后能接着做。公开原型的使用范围是一个代码仓库，部分设想还没实现。百度讨论的是<strong>团队怎么分工</strong>，DeepSeek 讨论的是<strong>助手怎样把分到的事办下去</strong>。<sup>[2–3]</sup></p>
   <figure class="lab" data-demo="route" data-state="0">
   <h3>一个入口，两件事各自推进</h3><p class="instruction">按顺序切换四个阶段。</p>
   <div class="controls" role="group" aria-label="一个入口，两件事各自推进"><button type="button" aria-pressed="true">分派任务</button><button type="button" aria-pressed="false">并行处理</button><button type="button" aria-pressed="false">接收更正</button><button type="button" aria-pressed="false">回传状态</button></div>
@@ -132,8 +130,8 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 <section class="card" id="c4" aria-labelledby="heading4">
   <div class="label"><span>04</span>决定权</div>
   <h2 id="heading4">AI 能主动做事，权限给到哪一步？</h2>
-  <p>主动意味着 AI 可以在条件满足时自己开始，不必等人逐条下指令。授权要看行动的后果：读取允许使用的资料、写内部草稿，通常可以在限定范围内先做。涉及付款、改订单、作出对外承诺，就要让有权限的人看到依据和不确定的地方，并决定是否执行。</p>
-<p>审批还要有实权：人能挡住动作、查到谁在何时依据什么做了决定，并能接手纠错。读取什么和能做什么要分别设限。否则，把决定交还给人的最后一步，很容易退化成对着一段看似合理的答案点同意。</p>
+  <p>主动意味着系统发现条件满足，就可以自己开始处理。可以先把权限分成两种：一是<strong>允许看什么</strong>，二是<strong>允许改什么或发什么</strong>。一个智能体可以被允许读取库存、起草内部说明，同时没有权限改订单或向客户承诺新日期。</p>
+<p>真正能把关的人，需要看得到原始依据、AI 还没确认的地方，以及点批准之后会发生什么。只给一段摘要和一个「同意」按钮，人很难发现错在哪里。资料有冲突时，先停下，由负责人核对。事后也应能查到谁批准了什么，并在需要时接手纠错。</p>
   <figure class="lab" data-demo="gate" data-state="0">
   <h3>同一个任务，可以给不同权限</h3><p class="instruction">切换下一步动作，观察系统应该让它走到哪。</p>
   <div class="controls" role="group" aria-label="同一个任务，可以给不同权限"><button type="button" aria-pressed="true">读取资料</button><button type="button" aria-pressed="false">对外承诺</button><button type="button" aria-pressed="false">依据冲突</button></div>
@@ -144,34 +142,32 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 </section>
 <section class="card" id="c5" aria-labelledby="heading5">
   <div class="label"><span>05</span>AGI</div>
-  <h2 id="heading5">更通用的 AI，会把工作推到哪一步？</h2>
-  <p>通用人工智能（AGI）大致指能跨很多领域处理不同类型认知任务的 AI。Google DeepMind 的定义框架把三个问题分开：它<strong>会多少种事、每种做得多好、能自主做多久</strong>。能持续跟完一个流程，主要说明它在特定条件下能接住长任务。<sup>[4]</sup></p>
-<p>如果未来的 AI 能在陌生任务里学会新工具、找人补齐信息、验证结果，小团队能做的事会更多。但「模型做得到」和「公司交得出去」之间，还有可靠性、成本、资料权限和出错后的责任。公司现在就能重排一条流程，无须先等到行业认定 AGI 已经到来。</p>
-  
-</section>
+  <h2 id="heading5">什么叫通用人工智能？</h2>
+  <p>今天的助手可以按一条熟悉的流程办事。设想它遇到没做过的工作，也能弄懂要求、学会用新工具、主动补资料并检查结果，而且这种能力可以跨很多领域使用。这就是<strong>通用人工智能</strong>（AGI）想描述的方向。</p>
+<p>Google DeepMind 提出的框架把三个问题分开：<strong>会多少种事、每种做得多好、做事时需要多少人工介入</strong>。一个助手能跟着订单跑上一天，说明它能在特定条件下办长任务，单凭这一点还无法判断它能否在其他领域表现得同样好。<sup>[4]</sup></p>
+<p>若能力真的广泛而可靠，小团队就可能同时推进过去负担不起的工作。但能提出方案，和能让方案落地，之间还有资料权限、执行成本和责任。企业可以从现有工具做得到的步骤改起，暂时看不清楚的结果交给人核对。</p>
+  </section>
 <section class="card" id="c6" aria-labelledby="heading6">
   <div class="label"><span>06</span>行业愿景</div>
   <h2 id="heading6">几家 AI 公司想把能力交给谁？</h2>
-  <p>这些公开愿景并非同一套预测。侧重点可以放在三个问题上。</p>
+  <p>这些公开愿景可以按三个问题来看。每家公司谈的是自己想做成什么，能否做成还要看真实使用的结果。</p>
 <div class="outlooks">
-<p><strong>个人能做多大的事？</strong>OpenAI 提出让人人都能用上个人 AGI。Meta 想象个人 AI 让一人工作室也做得起小批量定制。阿里巴巴则设想，大量可调用的机器智能可以拆解并推进过去难以负担的长期任务。<sup>[5、10–11]</sup></p>
-<p><strong>组织怎么做得更好？</strong>微软强调由人主导、围绕结果重做流程。Google 的研究助手瞄准另一种工作：帮助科学家更快提出待验证的解释和实验思路。<sup>[8–9]</sup></p>
-<p><strong>效率收益会流向谁？</strong>Anthropic 联合创始人达里奥·阿莫代讨论过就业冲击和财富集中。Anthropic 的企业客户访谈也提到员工对监控的顾虑，以及一线专家参与改流程的重要性。这些访谈帮助理解采用过程，不能代表所有雇主。<sup>[6–7]</sup></p>
+<p><strong>个人能做多大的事？</strong>OpenAI 设想人人都能使用个人 AGI，让个人也能调动原来主要由大型机构提供的研究和执行能力。Meta 更强调人可以按自己的需求使用 AI，例如一人工作室也能承接定制。阿里巴巴则着眼于规模：当机器能力足够便宜、能同时调用多份，就有机会把过去太费人力的长任务拆开做。<sup>[5、10–11]</sup></p>
+<p><strong>组织怎么做得更好？</strong>微软主张从要改善的业务结果出发，先理清交接和资料，再把 AI 加到适合的环节。Google 给了科研方向的例子：AI 可以从一个研究目标提出几种解释和检查方法，科学家决定哪些值得花时间做实验。<sup>[8–9]</sup></p>
+<p><strong>效率收益会流向谁？</strong>Anthropic 联合创始人达里奥·阿莫代担心，就业受到冲击时，收益可能集中到拥有技术的一方。Anthropic 访问采用 AI 的企业时，也听到员工担心系统变成监控工具。访谈来自其企业客户，能说明这种顾虑确实出现过。<sup>[6–7]</sup></p>
 </div>
-  
-</section>
+  </section>
 <section class="card" id="c7" aria-labelledby="heading7">
   <div class="label"><span>07</span>岗位</div>
   <h2 id="heading7">任务先变，岗位和学习路径也会变</h2>
-  <p>国际劳工组织及合作机构在 2025 年估计，全球约四分之一的劳动者所在职业，部分或更多任务可能受到生成式 AI 影响。这个数字说的是<strong>工作内容有多大机会被改变</strong>，不能拿来预测失业人数。一个岗位变成少做例行整理、多做复核和沟通，也是一种改变。<sup>[12]</sup></p>
-<p>初级任务还承担着培养新人的作用。若团队把整理、校对全部交给 AI，换来的可能是一群从未看过原始材料、却要直接判断复杂异常的新人。可以保留低风险任务让他们先自己判断，再对照 AI 的草稿和老同事的解释。对个人，值得练的是说明目标、核查依据和向同事解释取舍。<sup>[7]</sup></p>
-  
-</section>
+  <p>一个岗位往往由几种工作拼在一起。同一个人既整理资料，也核对异常、跟别人沟通。如果整理交给 AI，剩下的工作可能变得更重要，岗位的内容和人数也可能跟着变。国际劳工组织及合作机构估计，全球约四分之一的劳动者所在职业至少有一部分任务可能受生成式 AI 影响。这个数是在估计哪些工作内容可能改变，不能用来推算人会少多少。<sup>[12]</sup></p>
+<p>初级任务还有一个作用：给新人练手。若整理、校对全由 AI 做，新人可能第一次上手就要处理复杂异常，却没机会看过一份完整的原始材料。团队可以保留少量低风险任务，让新人先自己判断，再与 AI 草稿、老同事的解释对照。<sup>[7]</sup></p>
+  </section>
 <section class="card" id="c8" aria-labelledby="heading8">
   <div class="label"><span>08</span>时间</div>
   <h2 id="heading8">省出来的时间，最后归谁？</h2>
-  <p>先算<strong>净节省</strong>：少花在草稿上的时间，要减去审核、修错和维护所增加的工时。再决定怎么分：企业可以提高产量，也可以留时间做培训、减少加班，或让员工更早下班。工具本身不会替团队作这个决定。</p>
-<p>OpenAI 的政策讨论稿建议试点每周 32 小时、四天工作制，前提是工资、产出和服务质量都不下降。它是一项政策提议。对团队来说，更具体的问题是：在服务质量不降的情况下，哪些人获得了时间，哪些人多了审核和返工？<sup>[13]</sup></p>
+  <p>先算这份工作<strong>一共少花了多少时间</strong>。AI 把初稿写快了，后面如果多了一轮审核和返工，这些时间也要算进去。净省出来的时间可以拿来接更多工作、做培训、少加班或早点下班。同一笔节省，用在不同地方，员工感受到的变化不一样。</p>
+<p>OpenAI 的政策讨论稿提出，可以让雇主与工会试行每周四天、共 32 小时，试行期间维持工资、产出和服务水平。对团队来说，可以从一个流程开始，看看省下的时间落到了谁手里，又是谁承担了新增的审核工作。<sup>[13]</sup></p>
   <figure class="lab" data-demo="time" data-state="2">
   <h3>四小时净节省，可以怎么分？</h3><p class="instruction">移动滑杆，分配给产出和其他用途。</p>
   <div class="slider"><label for="hours">用于增加产出的小时数</label><input id="hours" type="range" min="0" max="4" value="2" step="1"></div>
