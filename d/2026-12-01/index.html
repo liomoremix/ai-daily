@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>展望未来的工作模式 · AI每日一识</title>
+<meta name="description" content="当 AI 能接下一件事，顺着流程做几步，还能在遇到例外时把它交回人手，一天的工作会怎么变？从一张交付延期单，看公司怎样重排分工、人怎样保有判断和决定权。">
+<style>
+:root{color-scheme:light;--ink:#202947;--soft:#526179;--paper:#f7f7f3;--lift:#fffefa;--line:#d8dfe5;--blue:#343f8c;--active:#3d4ba5;--tint:#edf0fb;--gold:#f4cd87}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+a{color:#344697;text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #6975ca;outline-offset:4px}
+.hero{background:#1a2140;color:#f8f7f0;border-bottom:5px solid var(--gold);isolation:isolate;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background:radial-gradient(ellipse at 87% 65%,#3d4a84,transparent 50%),radial-gradient(ellipse at 0 0,#313e75,transparent 45%)}
+.hero-inner{width:min(1120px,100% - 64px);margin:auto;padding:41px 0 45px}
+.mast{padding-bottom:19px;border-bottom:1px solid #6b7391;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.83rem;letter-spacing:.11em;color:#d3daef}.mast strong{font-weight:700;color:#f8f7f0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:34px;align-items:center;padding-top:37px}.hero-art{display:block;width:100%;max-width:438px;justify-self:end}
+.hero h1{font-size:clamp(2.65rem,5.1vw,4.8rem);line-height:1.14;margin:0;letter-spacing:.02em;font-weight:780}
+.hero h1 span{display:block}.hero-grid p{line-height:1.76;color:#e3e7f6;font-size:clamp(1rem,1.7vw,1.2rem);margin:20px 0 0;max-width:30em}
+.hero-meta{margin:24px 0 0;display:flex;gap:11px;align-items:center;color:#f6d699;font-size:.84rem;font-weight:650;letter-spacing:.07em}
+.hero-meta i{display:inline-block;width:18px;height:2px;background:#f6d699}
+.shell{width:min(1110px,100% - 64px);margin:0 auto;display:grid;grid-template-columns:150px minmax(0,790px);gap:48px;justify-content:center;padding:50px 0 64px}
+nav{position:sticky;top:24px;height:max-content;border-top:1px solid #afbac9;padding-top:14px}
+.nav-title{margin:0 0 7px;font-size:.83rem;font-weight:700;color:#465474;letter-spacing:.12em}
+nav a{display:block;text-decoration:none;padding:9px 0;color:#414e70;font-size:.94rem}
+nav a:hover{text-decoration:underline}
+article{min-width:0}
+.card{background:var(--lift);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,4vw,44px);margin-bottom:20px;scroll-margin-top:18px}
+.label{color:var(--blue);font-size:.82rem;font-weight:700;letter-spacing:.1em;display:flex;align-items:center;gap:9px;margin:0 0 12px}
+.label span{font:700 .77rem/1.3 system-ui;letter-spacing:.06em;border:1px solid #c4cae4;padding:3px 6px;border-radius:4px}
+h2{font-size:clamp(1.43rem,3.1vw,2.13rem);line-height:1.38;margin:0 0 20px;letter-spacing:.005em}
+.card p,.reflection p{font-size:1.035rem;line-height:1.84;margin:0 0 15px;overflow-wrap:anywhere}
+.card p:last-child,.reflection p:last-child{margin-bottom:0}
+strong{font-weight:760}sup{font-size:.7em;color:var(--blue);white-space:nowrap;margin-left:.15em}
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin:22px 0 16px;border-top:1px solid var(--line)}
+.views>div{padding:16px 0;border-bottom:1px solid var(--line)}
+h3{font-size:1.04rem;line-height:1.5;margin:0 0 5px;color:#374586}
+.views p{font-size:.98rem;line-height:1.72}
+.lab{margin:26px 0 0;background:#f1f3fa;border:1px solid #d9dff1;border-radius:11px;padding:clamp(12px,3vw,20px);min-width:0}
+.lab h3{color:var(--ink);margin-bottom:4px}.lab .instruction{margin:0 0 12px;font-size:.9rem;color:var(--soft);line-height:1.54}
+.controls{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}.controls button{min-height:43px;padding:6px 11px;border-radius:7px;background:#fff;color:#26366d;border:1px solid #bcc7e4;font-family:inherit;font-size:.89rem;cursor:pointer}
+.controls button[aria-pressed="true"]{background:var(--active);color:white;border-color:var(--active);font-weight:700}.controls button:hover:not([aria-pressed="true"]){background:#e3e8fa}
+.slider{margin:4px 0 10px}.slider label{display:block;font-size:.93rem;font-weight:700}.slider input{display:block;width:100%;margin:4px 0;min-height:34px;accent-color:var(--active);cursor:pointer}
+.graph{display:block;width:100%;max-width:530px;margin:4px auto 9px;height:auto}
+.graph text{font-family:inherit;font-size:15px;font-weight:700;text-anchor:middle;fill:#465475}
+.graph text.small{font-size:12px}.graph .edge{fill:none;stroke:#abb8d4;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.graph .edge.selected{stroke:#4a5db6;stroke-width:3}.graph .box rect{fill:#fff;stroke:#b8c4e1;stroke-width:1.4}
+.graph .box.selected rect{fill:#4656aa;stroke:#4656aa}.graph .box.selected text{fill:white}
+.graph .node{fill:#fff;stroke:#98a6ce;stroke-width:3}.graph .node.selected{fill:#f6cc83;stroke:#3d4ba0}
+.graph .amount{font-size:12px}.graph .lit{animation:arrive .34s ease-out}
+@keyframes arrive{from{opacity:.48}to{opacity:1}}
+.result{padding:12px 13px;border-left:3px solid #6370bb;background:#fff;border-radius:0 6px 6px 0;min-height:76px}
+.result strong{display:block;font-size:.94rem}.lab .result p{font-size:.93rem;line-height:1.61;margin:2px 0 0;color:#495775}
+.lab figcaption{font-size:.75rem;margin-top:8px;color:#536280}
+.reflection{background:#e9edf9;border:1px solid #cfd7ef;border-radius:14px;padding:clamp(22px,4vw,40px);scroll-margin-top:18px}
+.reflection h2{font-size:1.45rem;margin-bottom:12px}
+footer{margin-top:24px;padding:12px 0 0;border-top:1px solid #bfc7d3;scroll-margin-top:16px}
+summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#31427e}footer ol{padding-left:1.6em}footer li{margin:8px 0;line-height:1.6;font-size:.94rem}footer a{overflow-wrap:anywhere}
+.footer-note{color:#536178;font-size:.86rem;line-height:1.6}
+@media(max-width:940px){.shell{gap:28px;grid-template-columns:118px minmax(0,710px)}}
+@media(max-width:720px){.hero-inner,.shell{width:calc(100% - 36px)}.hero-inner{padding:26px 0 30px}.mast{padding-bottom:12px}.hero-grid{grid-template-columns:1fr;gap:18px;padding-top:25px}.hero-art{max-width:340px;justify-self:start}.hero-grid p{margin-top:13px}.hero-meta{margin-top:15px}.shell{display:block;padding:21px 0 44px}nav{position:static;display:flex;flex-wrap:wrap;column-gap:14px;row-gap:1px;margin-bottom:19px;padding:0 0 7px;border-top:0;border-bottom:1px solid #bdc5d5}.nav-title{display:none}nav a{padding:6px 0}.card{margin-bottom:15px}.views{grid-template-columns:1fr}.card p,.reflection p{font-size:1rem}}
+@media(max-width:400px){.hero-inner,.shell{width:calc(100% - 28px)}.card{padding:17px}.lab{padding:11px}.hero h1{font-size:2.45rem}.hero-art{max-width:320px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="mast"><strong>AI每日一识</strong><time datetime="2026-12-01">2026 年 12 月 1 日</time></div>
+    <div class="hero-grid">
+      <div><h1><span>展望未来的</span><span>工作模式</span></h1><p>当 AI 能接下一件事，顺着流程做几步，还能在遇到例外时把它交回人手，一天的工作会怎么变？从一张交付延期单，看公司怎样重排分工、人怎样保有判断和决定权。</p><div class="hero-meta"><i aria-hidden="true"></i>约 13 分钟 · 5 个可操作图解</div></div>
+      <svg class="hero-art" viewBox="0 0 400 268" role="img" aria-label="同一个交付任务连接智能体和人，结果回到下一轮">
+<rect x="1" y="1" width="398" height="266" rx="16" fill="#242e55" stroke="#7681ac"/>
+<path d="M34 39H366" stroke="#68759e" stroke-width="1"/>
+<text x="31" y="27" fill="#e9ecf8" font-size="14" font-weight="700">从一张延期单开始</text>
+<path d="M199 103v24m0 0H121v21m78-21h79v21M121 194v25h157v-25M200 219v16" stroke="#b2bde5" stroke-width="2" fill="none"/>
+<path d="m116 141 5 7 5-7m147 0 5 7 5-7m-88 87 5 7 5-7" fill="none" stroke="#b2bde5" stroke-width="2"/>
+<rect x="124" y="60" width="151" height="42" rx="9" fill="#f4ce89"/><text x="199" y="87" text-anchor="middle" font-size="18" font-weight="700" fill="#222944">设备交付延期</text>
+<rect x="51" y="150" width="140" height="44" rx="8" fill="#3c4a81" stroke="#7f90c9"/><text x="121" y="177" text-anchor="middle" font-size="16" font-weight="700" fill="#f1f3fc">AI 查资料 · 拟方案</text>
+<rect x="208" y="150" width="140" height="44" rx="8" fill="#3c4a81" stroke="#7f90c9"/><text x="278" y="177" text-anchor="middle" font-size="16" font-weight="700" fill="#f1f3fc">人核实 · 做决定</text>
+<text x="200" y="253" text-anchor="middle" font-size="14" fill="#f4d39a">用处理结果改进流程</text>
+</svg>
+    </div>
+  </div>
+</header>
+<main class="shell">
+<nav aria-label="文章目录">
+  <p class="nav-title">文章目录</p>
+  <a href="#c1">一次交付延期</a>
+  <a href="#c2">公司怎么改</a>
+  <a href="#c6">AI 怎么接事</a>
+  <a href="#c8">更远的未来</a>
+  <a href="#c10">跟我有什么关系</a>
+  <a href="#sources">资料出处</a>
+</nav>
+<article aria-label="展望未来的工作模式">
+<section class="card" id="c1" aria-labelledby="heading1">
+  <div class="label"><span>01</span>工作日</div>
+  <h2 id="heading1">如果 AI 先发现了交付要延期？</h2>
+  <p>周二早上，设备公司的交付协调员林岚打开工作群。原定周五发出的设备，缺了一个关键部件。她过去通常要问采购什么时候到货，请仓库查能否调货，再和生产同事确认工序能不能挪，最后才敢给客户打电话。哪怕每个人回消息都很快，她也得在几个系统之间核对进度。</p>
+<p>现在想象另一种工作日。系统看到供应商更新了日期，先在授权范围内查库存、汇总三种处理方案，再把需要确认的地方送到林岚手边。她点开一份交接单，能看见日期从哪来、哪些人已经确认、哪条消息还是估计。她要求仓库复核一批库存，和客户商量能否分批交付，再由有权限的同事签字。</p>
+<p>AI 能读懂请求、调用工具并把事情往前推进时，人们常把这样的软件叫作<strong>智能体</strong>。本页用林岚这段虚构的一天，区分三件事：今天能尝试的工作方式、研究团队正在解决的难题，以及需要社会做选择的未来。</p>
+  <figure class="lab" data-demo="day" data-state="0">
+  <h3>跟着林岚走一遍</h3><p class="instruction">切换时间，看看交付协调员的一天。</p>
+  <div class="controls" role="group" aria-label="跟着林岚走一遍"><button type="button" aria-pressed="true">09:00</button><button type="button" aria-pressed="false">10:20</button><button type="button" aria-pressed="false">11:40</button><button type="button" aria-pressed="false">16:00</button></div>
+  <svg class="graph" viewBox="0 0 384 99" role="img" aria-label="发现缺料"></svg>
+  <div class="result" aria-live="polite"><strong>发现缺料</strong><p>AI 读取授权范围内的到货变更，打开内部任务单。</p></div>
+  <figcaption>情景示意，不含真实账本。</figcaption>
+  </figure>
+</section>
+<section class="card" id="c2" aria-labelledby="heading2">
+  <div class="label"><span>02</span>公司</div>
+  <h2 id="heading2">为什么给每个人开个 AI 账号还不够？</h2>
+  <p>2026 年 11 月 12 日，百度世界大会上，李彦宏把 AI 比作新的电力，把<strong>智能组织</strong>比作重新设计过的厂房。借这个比喻看林岚的公司：如果采购、仓库、生产各用 AI 把回复写得更快，但仍各记各的日期，客户等待的时间可能一点也没缩短。大家加速了各自那一步，交接还和从前一样慢。</p>
+<p>重新设计工作，要先找出任务卡在哪里。谁维护交期？缺料消息该到谁手里？哪个版本的库存可以当依据？谁能对客户作出承诺？把这些问题答清楚，AI 才能沿着一条明确的路帮忙。李彦宏把他的设想归结为三个原则：打破岗位边界、沉淀隐性知识、设计流程闭环。<sup>[1]</sup></p>
+<p>这套想法今天变得具体，是因为 AI 已经可以尝试在聊天、表格和业务系统之间处理连续的几步工作。百度在会上称，过去一年，公司内部智能体每周完成的「有效工作任务」从约 8.4 万件增至超过 100 万件。这是百度按内部口径披露的任务数。演讲没有给出独立核验，也不能据此换算净省工时或利润。<sup>[1]</sup></p>
+  
+</section>
+<section class="card" id="c3" aria-labelledby="heading3">
+  <div class="label"><span>03</span>公司</div>
+  <h2 id="heading3">一个任务能跨部门，责任怎么分？</h2>
+  <p>第一条原则是<strong>打破岗位边界</strong>。过去，林岚可能要先找采购的人，等一个答复，再去问生产。以任务组织工作时，大家先看同一张「这批设备如何交付」的任务单。采购确认到货，仓库确认实物，生产提供两套排程，林岚负责对客户沟通。能并行的就并行，每个判断都有留下姓名的负责人。</p>
+<p>李彦宏在会上用 Builder 和 Seller 概括他对岗位的推测。前者创造新东西，比如设计一套更容易交付的方案；后者连接人与人、建立信任，比如向客户解释变更，听清对方真正不能让步的条件。同一个人一天内就可能做这两类事。这个说法提供了一个观察工作的角度，在安全检查、验收、财务审批等环节，专业资格和责任仍有具体归属。<sup>[1]</sup></p>
+<p>部门之间少传几次话，并不要求取消部门。遇到一个客户要优先发货、另一个客户也同样着急的冲突，必须有人看见资源约束、决定取舍，并解释自己为什么这么选。可以让 AI 把冲突摆上桌，谁有权裁决要提前说清楚。</p>
+  
+</section>
+<section class="card" id="c4" aria-labelledby="heading4">
+  <div class="label"><span>04</span>公司</div>
+  <h2 id="heading4">老同事脑子里的经验怎么留下来？</h2>
+  <p>第二条原则是<strong>沉淀隐性知识</strong>，也就是把老同事会做却很少写下来的判断，变成别人也能用的资料。库存表上有五件，老师傅先问其中几件已预留给别的订单；如果是特殊型号，他还会查历史返修记录。新人往往只看到那个「五」。</p>
+<p>实用的做法是留下做事时可以查的规则：哪张表是准的、遇到什么情况要排除、哪些例外必须问人、规则由谁维护。附上一条正常例子和一条反例，下次新人和 AI 都能对着查。比如「已预留」或「待检验」的库存不得算进可承诺数量，并给规则写上生效日期。</p>
+<p>写成规则的经验也会过期。如果仓库改了状态名称，没人更新说明，错一次就可能变成错一批。还有些经验涉及客户隐私、谈判细节或只有现场人员能看见的情况。团队应约定谁可以看资料、用来做什么，给不能写成通用规则的例外保留找人的入口。<sup>[1]</sup></p>
+  
+</section>
+<section class="card" id="c5" aria-labelledby="heading5">
+  <div class="label"><span>05</span>公司</div>
+  <h2 id="heading5">越自动，事情就会越顺吗？</h2>
+  <p>第三条原则是<strong>设计流程闭环</strong>。把它想成收货回执：做完一件事，要收到结果、拿结果和原目标比较，再决定下次怎么改。林岚今天改了排期，周五要查货是否真发出、客户是否收到通知、需要多少人工返工。只有这些反馈回来，团队才知道改动帮了谁。</p>
+<p>如果只奖励「回复快」，系统很容易给每个人立刻发一句「正在处理」，但客户最关心的交期依然没有答案。用一组指标能看得更清楚：多久给出可执行的答复、后来改了几次、客户是否接受、有没有违背承诺。一个异常反复发生，就回头检查取数、规则或审核环节。</p>
+<p>对于低风险步骤，可以先小范围试做，定期抽查。修改发货规则、取消复核或扩大可见数据范围，要有负责人确认。这样，团队是在用真实结果修流程，每轮的效果可以被复盘，出问题也可以撤回改动。<sup>[1]</sup></p>
+  <figure class="lab" data-demo="loop" data-state="0">
+  <h3>选择你要考核的目标</h3><p class="instruction">同一件延期单，两种评分方式。</p>
+  <div class="controls" role="group" aria-label="选择你要考核的目标"><button type="button" aria-pressed="true">只看回复速度</button><button type="button" aria-pressed="false">同时看处理结果</button></div>
+  <svg class="graph" viewBox="0 0 384 121" role="img" aria-label="很快回复，事情还没解决"></svg>
+  <div class="result" aria-live="polite"><strong>很快回复，事情还没解决</strong><p>系统给出「正在处理」就得分。客户重复来问，仍然没有拿到可执行的安排。</p></div>
+  <figcaption>情景示意，不含真实账本。</figcaption>
+  </figure>
+</section>
+<section class="card" id="c6" aria-labelledby="heading6">
+  <div class="label"><span>06</span>智能体</div>
+  <h2 id="heading6">DeepSeek 为什么要分接单和办事？</h2>
+  <p>把前台电话和仓库盘点交给同一个人，电话容易占线，盘点也容易被打断。DeepSeek Harness 团队 11 月发布的《Super-agent 设计探索》，提出了类似的分工：一个「接单台」负责和人沟通、协调多件事，几个「办事员」各自在自己的任务里工作。新问题进来，接单台可以继续回复，先前那项工作仍能推进。<sup>[2–3]</sup></p>
+<p>把它放回林岚的例子：同一个助手在聊天窗口接到「核对库存」，开一张任务单。另一件「整理客户回复」可以同时开始。林岚后来在原任务里补充「不要算预留件」，任务要接得住这条更正，保留最新进度和它依据的资料。碰到系统重启，恢复任务依赖保存过的状态；是否能接着做，要看上一步有没有外部副作用、能否确认已经做过。<sup>[2–3]</sup></p>
+<p>设计文章追求四件事：换入口能接上，同一时间能办多件事，有合适的信号能主动推进，长时间运行遇到问题还能恢复。公开原型做的是一个代码仓库内的协作，可接入飞书等入口。团队说明，设计文章里的部分方向尚未在公开原型实现。这里的交付案例是借它解释分工，办公场景的效果要另做验证。<sup>[2–3]</sup></p>
+  <figure class="lab" data-demo="route" data-state="0">
+  <h3>一处接单，两件事并行</h3><p class="instruction">试着发出一项任务，再补充一条规则。</p>
+  <div class="controls" role="group" aria-label="一处接单，两件事并行"><button type="button" aria-pressed="true">接到新任务</button><button type="button" aria-pressed="false">同时办两件事</button><button type="button" aria-pressed="false">补充一条规则</button><button type="button" aria-pressed="false">查看交接单</button></div>
+  <svg class="graph" viewBox="0 0 384 136" role="img" aria-label="接单台开一张任务单"></svg>
+  <div class="result" aria-live="polite"><strong>接单台开一张任务单</strong><p>林岚说「查一下这批设备的可用库存」。接单台记下目标，交给库存办事员。</p></div>
+  <figcaption>情景示意，不含真实账本。</figcaption>
+  </figure>
+</section>
+<section class="card" id="c7" aria-labelledby="heading7">
+  <div class="label"><span>07</span>智能体</div>
+  <h2 id="heading7">AI 可以主动和客户说什么？</h2>
+  <p>「看见缺料就提醒林岚」和「看见缺料就向客户承诺新日期」之间，差的是授权。第一类是内部提示，错了通常还能纠正；第二类可能改变客户的生产安排。AI 可能读到了过期库存，也可能把供应商邮件里的预计到货当成确定日期。它越会办事，一次误判的影响就可能越大。</p>
+<p>可以按后果划线。查授权资料、做内部草稿，按既定范围执行。需要改变订单、花钱或向外作保证时，把原始依据、尚未确认的地方和拟执行的动作一并交给指定负责人。资料互相冲突时，暂停相应的动作，并写清要找谁确认。</p>
+<p>同时还要有人能停下来、看见过程并纠错。比如客服主管能查到谁改了日期、依据是哪一版记录、客户收到了什么，以及系统是否已重复发送。允许哪些信息给 AI 看，也要和允许它做什么分开。你可以授权它读取公开交付规则，同时不给它读取员工私聊、修改客户记录的权限。</p>
+  <figure class="lab" data-demo="gate" data-state="0">
+  <h3>同一条缺料消息，能授权到哪？</h3><p class="instruction">选一个动作，看它会走到哪一步。</p>
+  <div class="controls" role="group" aria-label="同一条缺料消息，能授权到哪？"><button type="button" aria-pressed="true">查内部库存</button><button type="button" aria-pressed="false">向客户承诺</button><button type="button" aria-pressed="false">两张库存表冲突</button></div>
+  <svg class="graph" viewBox="0 0 384 137" role="img" aria-label="允许在授权内查询"></svg>
+  <div class="result" aria-live="polite"><strong>允许在授权内查询</strong><p>AI 只读已授权的库存和订单状态，把来源时间一并交给林岚。</p></div>
+  <figcaption>情景示意，不含真实账本。</figcaption>
+  </figure>
+</section>
+<section class="card" id="c8" aria-labelledby="heading8">
+  <div class="label"><span>08</span>更远的未来</div>
+  <h2 id="heading8">AGI 会怎样改变工作的上限？</h2>
+  <p>想象一位同事，能换好几种工作还接得住陌生问题：读资料、学会新工具、找人确认，再检查交付。<strong>通用人工智能</strong>（AGI）大致指能跨许多领域完成不同类型的认知任务的 AI。通用是「能做得多」，熟练是「每一项做得多好」，在没人盯着时能工作多久又是另一个问题。Google DeepMind 提出的研究框架，就将能力的广度、水平与使用时的自主程度分别讨论。<sup>[4]</sup></p>
+<p>当熟悉流程的 AI 能整理一份交付单时，公司已经可以改变工作方式。如果以后 AI 也能学习一家陌生工厂的规则，和其他系统协作处理复杂异常，组织变化可能更大：过去得请好几位专家轮流看的事，可能同时得到几种可比较的方案。小团队也可能有余力尝试过去做不起的定制服务。</p>
+<p>即便在这个设想里，模型的能力、企业能安全地用到什么程度、社会怎么分配收益，仍是三件事。AI 能比较方案，供应商的工厂也得真有零件。它可以快速起草承诺，客户仍有权要求知道谁负责。用一种长任务演示推断 AGI 何时到来，证据还不够。</p>
+  
+</section>
+<section class="card" id="c9" aria-labelledby="heading9">
+  <div class="label"><span>09</span>更远的未来</div>
+  <h2 id="heading9">几家 AI 公司想走向同一个未来吗？</h2>
+  <p>把公开愿景放在一起，可以看到一些共通点：个人能调动更多帮手，小团队能处理更复杂的工作，很多任务会跨过今天的岗位边界。各家对「最值得解决什么」的侧重点不同。以下比较的是代表性公开表述，每项的证据所处阶段也不同。</p>
+<div class="views">
+<div><h3>OpenAI · 个体能调用什么？</h3><p>提出让人人都能拥有个人 AGI，也希望在人的监督下用 AI 加速 AI 研究。愿景里，普通人可调动过去只有大机构才有的研究和执行能力。能否普遍受益，还取决于价格、可用性和谁掌控工具。<sup>[5]</sup></p></div>
+<div><h3>Anthropic · 谁有机会分享收益？</h3><p>联合创始人达里奥·阿莫代谈到强大 AI 可能带来的发展，也担心财富集中和就业冲击。公司对正在采用 AI 的企业访谈显示，员工会在意系统是否变成监控工具，以及他们是否有机会参与工作流程的改造。<sup>[6–7]</sup></p></div>
+<div><h3>Google · 能不能加快发现？</h3><p>Google 的研究助手可以按研究目标提出待检验的解释和实验思路。这里最容易看清「给出一个想法」和「拿到可靠证据」的距离。实验与专业判断仍需要时间与资源。<sup>[8]</sup></p></div>
+<div><h3>微软 · 谁来重设计工作？</h3><p>微软提倡由人主导、AI 参与的企业。其内部实践文章写到，广发账号之后，还需要回到业务目标，梳理资料和交接，再把 AI 加入具体流程。它和百度关注的是同一个管理难题：工具买来了，流程由谁来改？<sup>[9]</sup></p></div>
+<div><h3>阿里巴巴 · 机器能承担多少思考？</h3><p>吴泳铭在 2026 年云栖大会设想，可大量调用的机器智能会把超长任务拆开并行处理，使小团队也有机会尝试更大的项目。这个规模是企业愿景，实际要看任务能否拆开、结果能否合并，以及成本。<sup>[10]</sup></p></div>
+<div><h3>Meta · 一个人能开一间工作室吗？</h3><p>Meta 的公开文章设想，个人 AI 可以帮助一人工作室设计定制玩具、家具或服装。一个人可能做得起过去嫌订单太小的生意。能否赚到钱还要看需求、交付、售后和渠道。<sup>[11]</sup></p></div>
+</div>
+<p>把这些愿景放回同一家公司，可能同时成立的是：林岚自己有一位助手，团队也有共享系统，但公司仍需界定哪些个人资料无需交给组织，哪些工作记录必须留下。能力变强后，这条边界比助手有多少更值得谈。</p>
+  
+</section>
+<section class="card" id="c10" aria-labelledby="heading10">
+  <div class="label"><span>10</span>我的工作</div>
+  <h2 id="heading10">岗位会少吗？新人怎么学？</h2>
+  <p>会有岗位被合并或缩减，也会有新需求出现。一个岗位通常由一束任务组成：同样叫「交付协调」，有找资料、核对、解释、说服、复盘。找资料省下的两小时，可能用来联系客户，也可能被公司用来增加接单量。哪种变化会出现，取决于订单需求、组织决策、工具成本和人是否有机会转向新工作。</p>
+<p>国际劳工组织及合作研究机构在 2025 年发布的研究估计，全球约四分之一的劳动者所在职业，有部分或更多任务可能受生成式 AI 影响。这是按工作内容估计的<strong>潜在影响范围</strong>。它不能用来预测哪四分之一的人会失业。影响也会因行业和岗位而不同：资料齐全的办公室工作较容易接入，面对面照护和现场维修还有身体操作与环境判断。<sup>[12]</sup></p>
+<p>还有一个容易漏掉的成本：新人以前靠查库存、跟单、旁听电话认识行业。若简单任务全交给软件，新人可能第一次出场就要处理难题，却从未看过基础工作。可以把练习重新放回工作里：让新人对照原始资料独立判断一单，再和 AI 草稿及老同事的解释对比，从低风险案例开始。<sup>[7]</sup></p>
+  
+</section>
+<section class="card" id="c11" aria-labelledby="heading11">
+  <div class="label"><span>11</span>我的工作</div>
+  <h2 id="heading11">省下来的时间，最后归谁？</h2>
+  <p>假设一个人每周少花四小时找资料、写初稿。团队可以多接一点单，可以把一部分时间还给员工，也可以留出时间学技能和处理棘手问题。同一个 AI 工具能出现在这三种公司里。决定员工感受的是新目标怎么设、工作量如何算、谁能参与分配。</p>
+<p>还得先算清「净省」多少。草稿节约四小时，复核用掉两小时，再多花一小时修错，实际只省一小时。订阅费用、打通资料、培训、值守、发生事故后的补救也有成本。反过来，有些收益不会显示在写稿用时上，比如提前发现延期、少打几通催单电话、客户有更稳妥的备选计划。</p>
+<p>OpenAI 的政策讨论稿提出过无减薪的每周 32 小时、四天工作制限期试点，并要求维持产出与服务水平。它是关于如何分配效率收益的政策设想。对一个工作团队来说，可以先把返工、加班、投诉和服务质量一起记下来，然后讨论这一轮省下来的时间用在哪。<sup>[13]</sup></p>
+  <figure class="lab" data-demo="time" data-state="2">
+  <h3>每周净省四小时，怎么分？</h3><p class="instruction">移动滑杆。右侧份额可用于学习、减轻加班或归还给员工。</p>
+  <div class="slider"><label for="hours">用于增加产出的小时数</label><input id="hours" type="range" min="0" max="4" value="2" step="1"></div>
+  <svg class="graph" viewBox="0 0 384 132" role="img" aria-label="多做原来的工作 2 小时，其余 2 小时"></svg>
+  <div class="result" aria-live="polite"><strong>多做原来的工作 2 小时，其余 2 小时</strong><p>一半增加产出，一半留给学习、减少加班或提早下班。</p></div>
+  <figcaption>情景示意，不含真实账本。</figcaption>
+  </figure>
+</section>
+<section class="card" id="c12" aria-labelledby="heading12">
+  <div class="label"><span>12</span>我的工作</div>
+  <h2 id="heading12">下周可以先试哪一件小事？</h2>
+  <p>挑一项经常做、结果容易查、出了差错能收回的工作。比如，每周收集项目进度时，让 AI 从获准使用的记录里摘出三列：交付物、负责人、原文出处。你对照两三条，看看有没有把旧日期当成新日期，或把「预计」改成「已完成」。这一轮只做内部草稿。</p>
+<p>试一轮后，把假设写出来：资料取哪里、哪条记录优先、什么情况让人接手、产生了多少返工。如果一条记录没有出处，让它标「待核对」，不要留下看似确定的空想。团队看得见错误，一线同事也能更正和补规则，才有条件扩大试用。</p>
+<p>这也是林岚的一天最值得留下的东西：她可以更少催进度，多一些时间看清事实，并把难办的取舍讲给同事和客户听。能把任务说明白、能读懂依据、能和受影响的人协商，是新工具进来以后依然有用的工作本领。</p>
+  
+</section>
+<section class="reflection" aria-labelledby="questions">
+  <h2 id="questions">想想你自己的工作</h2>
+  <p>如果 AI 明早可以接走你手上的一件重复工作，你会挑哪件？出于什么考虑，你会坚持亲自确认最后一步？</p>
+  <p>如果你的团队每周每人真的净省四小时，你希望拿其中多少时间接新活、学新东西或早点下班？团队需要约定什么，才能做到？</p>
+</section>
+<footer id="sources">
+  <details><summary>资料出处（13 项）</summary>
+  <ol><li><a href="https://finance.sina.com.cn/hy/hyjz/2026-11-12/doc-iniymwrc1218403.shtml" target="_blank" rel="noopener noreferrer">李彦宏在百度世界 2026 的演讲实录（现场速记）</a></li>
+<li><a href="https://vigenz.com/posts/deepseek-superagent-zh-full/" target="_blank" rel="noopener noreferrer">DeepSeek Harness 团队《Super-agent 设计探索》（中文文章整理，附原文入口）</a></li>
+<li><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener noreferrer">DeepSeek 官方 Super-agent 公开原型（含与设计文章的差异说明）</a></li>
+<li><a href="https://deepmind.google/research/publications/66938/" target="_blank" rel="noopener noreferrer">Google DeepMind：通用人工智能的能力级别框架</a></li>
+<li><a href="https://openai.com/index/built-to-benefit-everyone-our-plan/" target="_blank" rel="noopener noreferrer">OpenAI：让更多人从先进人工智能受益的计划</a></li>
+<li><a href="https://darioamodei.com/essay/the-adolescence-of-technology" target="_blank" rel="noopener noreferrer">Anthropic 联合创始人达里奥·阿莫代：强大人工智能的风险与转型</a></li>
+<li><a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener noreferrer">Anthropic：58 家企业客户如何使用人工智能（2026 年 11 月访谈）</a></li>
+<li><a href="https://blog.google/feed/google-research-ai-co-scientist/" target="_blank" rel="noopener noreferrer">Google Research：为科学家设计的人工智能研究助手</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2026/09/17/what-weve-learned-from-microsofts-own-ai-transformation/" target="_blank" rel="noopener noreferrer">微软：本公司怎样用人工智能重设计流程</a></li>
+<li><a href="https://home.alibabagroup.com/en-US/document-2039431633571938304" target="_blank" rel="noopener noreferrer">阿里巴巴：吴泳铭 2026 年云栖大会演讲</a></li>
+<li><a href="https://about.fb.com/news/2026/08/the-future-is-for-everyone/" target="_blank" rel="noopener noreferrer">Meta：个人超级智能与未来工作设想</a></li>
+<li><a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure" target="_blank" rel="noopener noreferrer">国际劳工组织：生成式人工智能与岗位潜在影响研究</a></li>
+<li><a href="https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf" target="_blank" rel="noopener noreferrer">OpenAI：智能时代的产业政策讨论稿（含缩短工时试点）</a></li></ol>
+  </details>
+  <p class="footer-note">资料核对日期：2026 年 11 月 30 日。林岚与设备交付案例为虚构情景。</p>
+</footer>
+</article>
+</main>
+<script>
+'use strict';
+const visuals = {"day":{"title":"跟着林岚走一遍","note":"切换时间，看看交付协调员的一天。","labels":["09:00","10:20","11:40","16:00"],"items":[["发现缺料","AI 读取授权范围内的到货变更，打开内部任务单。"],["核对方案","采购与仓库分别确认到货和库存。AI 记录两种可行排期和一条待核实信息。"],["和客户商量","林岚问清楚客户周五最低需要几台，并由有权限的人批准分批方案。"],["留好交接","把批准的日期、原始依据和下次查收时间写回同一张任务单。"]]},"loop":{"title":"选择你要考核的目标","note":"同一件延期单，两种评分方式。","labels":["只看回复速度","同时看处理结果"],"items":[["很快回复，事情还没解决","系统给出「正在处理」就得分。客户重复来问，仍然没有拿到可执行的安排。"],["追到结果，发现下一轮要改什么","除了回复时间，也查是否按约发货、改期几次、是否重开。若反复返工，就修正流程。"]]},"route":{"title":"一处接单，两件事并行","note":"试着发出一项任务，再补充一条规则。","labels":["接到新任务","同时办两件事","补充一条规则","查看交接单"],"items":[["接单台开一张任务单","林岚说「查一下这批设备的可用库存」。接单台记下目标，交给库存办事员。"],["查询和草稿同时推进","库存办事员继续核对。接单台另派一个办事员准备客户回复草稿，两件事各记各的进度。"],["更正进入原任务","林岚补一句「已预留的库存不算」。系统把消息交给库存任务，提醒回复草稿不要先写数量。"],["交接时看得见依据","库存任务更新了可用数量，也列明原始记录。回复仍是草稿，等待林岚核对。"]]},"gate":{"title":"同一条缺料消息，能授权到哪？","note":"选一个动作，看它会走到哪一步。","labels":["查内部库存","向客户承诺","两张库存表冲突"],"items":[["允许在授权内查询","AI 只读已授权的库存和订单状态，把来源时间一并交给林岚。"],["停在待批准","系统可拟新日期，但对外承诺由负责人确认。批准前，资料留在内部。"],["暂停并发起人工核对","两张表给出不同数量。AI 标记冲突，交回仓库确认，暂不继续计算新交期。"]]},"time":{"title":"每周净省四小时，怎么分？","note":"移动滑杆。右侧份额可用于学习、减轻加班或归还给员工。","items":[["每周 4 小时",""]]}};
+
+const namespace = 'http://www.w3.org/2000/svg';
+const diagram = {
+  edge(path, active = false) {
+    return this.element('path', { d:path, class:active ? 'edge selected lit' : 'edge' });
+  },
+  element(tag, attrs, message) {
+    const shape = document.createElementNS(namespace, tag);
+    for (const [key,value] of Object.entries(attrs)) shape.setAttribute(key,value);
+    if (message) shape.textContent = message;
+    return shape;
+  },
+  box(x,y,width,label,active = false) {
+    const frame = this.element('g', { class:active ? 'box selected lit' : 'box' });
+    frame.append(this.element('rect',{x,y,width,height:40,rx:8}),
+      this.element('text',{x:x+width/2,y:y+25},label));
+    return frame;
+  },
+  label(x,y,message,extra = '') {
+    return this.element('text',{x,y,class:extra},message);
+  },
+  point(x,y,active) {
+    return this.element('circle',{cx:x,cy:y,r:8,class:active ? 'node selected lit' : 'node'});
+  }
+};
+function workday(svg, state) {
+  const {labels} = visuals.day;
+  const states = ['缺料','核对','商议','交接'];
+  const positions = [52,145,239,332];
+  svg.append(diagram.edge('M52 52H332'));
+  if (state > 0) svg.append(diagram.edge('M52 52H'+positions[state],true));
+  positions.forEach((x,i) => svg.append(diagram.label(x,29,labels[i],'small'),
+    diagram.point(x,52,i===state),diagram.label(x,81,states[i])));
+}
+function feedback(svg, state) {
+  svg.append(diagram.edge('M100 45H142 M136 40L142 45L136 50 M236 45H278 M272 40L278 45L272 50',true),
+    diagram.edge('M329 66V89H55V67 M50 73L55 67L60 73',state===1));
+  svg.append(diagram.box(9,25,90,'发现缺料',true),diagram.box(147,25,90,'给出答复',true),
+    diagram.box(285,25,90,state===1 ? '核对结果':'记录用时',state===1),
+    diagram.label(192,111,state===1 ? '用实际结果修流程' : '到这里，速度已经计分','small'));
+}
+function routing(svg, state) {
+  svg.append(diagram.edge('M91 76H138 M132 71L138 76L132 81',true),
+    diagram.edge('M226 76H248V48H273 M267 43L273 48L267 53',true),
+    diagram.edge('M226 76H248V104H273 M267 99L273 104L267 109',state>=1));
+  svg.append(diagram.box(11,56,80,state===2 ? '补规则':'林岚',state===2),
+    diagram.box(140,56,86,'接单台',state===0),
+    diagram.box(275,28,99,state===3 ? '库存已核':'查库存',true),
+    diagram.box(275,84,99,state===3 ? '等待复核':'写草稿',state>=1),
+    diagram.label(184,23,state===3 ? '依据和状态回到任务单' : '同一入口，不同任务各有记录','small'));
+}
+function permission(svg, state) {
+  const positions = [66,192,318];
+  svg.append(diagram.box(141,12,102,'收到信号',true),
+    diagram.edge('M192 52V67H66V86 M192 67V86 M192 67H318V86'));
+  const paths = ['M192 52V67H66V86','M192 52V86','M192 52V67H318V86'];
+  svg.append(diagram.edge(paths[state],true));
+  const outcomes = ['只读查询','等人批准','暂停核对'];
+  positions.forEach((x,i)=>svg.append(diagram.box(x-52,86,104,outcomes[i],i===state)));
+}
+function allocation(svg, state) {
+  const sixty = 352/4;
+  const first = sixty*state;
+  const parts = [[16,first,'#4656aa'],[16+first,352-first,'#e9bd72']];
+  parts.forEach(([x,width,fill])=> {
+    if(width>0) svg.append(diagram.element('rect',{x,y:48,width,height:26,rx:4,fill,class:'lit'}));
+  });
+  svg.append(diagram.label(86,29,'增加产出 '+state+' 小时','amount'),
+    diagram.label(298,29,'用于其他 '+(4-state)+' 小时','amount'));
+  for (let i=0;i<=4;i++) {
+    const x=16+i*sixty;
+    svg.append(diagram.edge('M'+x+' 78v5'),diagram.label(x,101,String(i),'small'));
+  }
+  svg.append(diagram.label(192,121,'每周净省工时','small'));
+}
+const draw = {day:workday,loop:feedback,route:routing,gate:permission,time:allocation};
+for (const demo of document.querySelectorAll('[data-demo]')) {
+  const key = demo.dataset.demo;
+  const svg = demo.querySelector('svg');
+  const buttons = [...demo.querySelectorAll('button')];
+  const slider = demo.querySelector('input');
+  const title = demo.querySelector('.result strong');
+  const body = demo.querySelector('.result p');
+  function show(state) {
+    const copy = key==='time' ? [
+      '多做原来的工作 '+state+' 小时，其余 '+(4-state)+' 小时',
+      ['把四小时留给学习、减轻加班或缩短工作时间。需要团队明确这部分不再计入原任务量。',
+       '把大部分时间留给学习或休息，小部分用来接新单。',
+       '一半增加产出，一半留给学习、减少加班或提早下班。',
+       '部分时间归还给员工，其余用于多做原来的工作。',
+       '四小时都用来提高产量，员工的工作时长可以保持不变。'][state]
+    ] : visuals[key].items[state];
+    svg.replaceChildren();
+    svg.setAttribute('aria-label',copy[0]);
+    draw[key](svg,state);
+    buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===state)));
+    if (slider) slider.setAttribute('aria-valuetext',state+' 小时用于增加产出');
+    title.textContent=copy[0];
+    body.textContent=copy[1];
+    demo.dataset.state=String(state);
+  }
+  buttons.forEach((button,i)=>button.addEventListener('click',()=>show(i)));
+  if(slider) slider.addEventListener('input',()=>show(Number(slider.value)));
+  show(slider ? Number(slider.value) : 0);
+}
+
+</script>
+</body>
+</html>
