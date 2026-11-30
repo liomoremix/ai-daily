@@ -103,13 +103,13 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 <ol class="principles">
 <li><strong>打破岗位边界。</strong>先问「这件事要交付什么」，再请合适的人和 AI 一起做。能同时开展的工作就并行，每个关键判断仍有负责人。李彦宏还用「创造者」（Builder）和「连接者」（Seller）概括两类工作：一个做出新东西，一个和人沟通、建立信任。同一个人可以兼做两类工作。</li>
 <li><strong>沉淀隐性知识。</strong>老同事知道什么时候能照常处理，什么时候必须停下来查。这种没写下来的经验叫作隐性知识。把判断条件、例外和维护人写进团队资料，新人与 AI 才能照着查，规则过期也有人改。</li>
-<li><strong>设计流程闭环。</strong>先定目标，做完查结果，再按结果修正下一轮。比如把「是否解决问题」也算进去，只统计回复速度，容易得到一堆很快发出的「正在处理」。</li>
+<li><strong>设计流程闭环。</strong>先说清什么叫办完，执行后核对结果，再用查到的问题修正下一轮的做法。下面用开头的延期订单演示一次。</li>
 </ol>
-  <figure class="lab" data-demo="loop" data-state="0">
-  <h3>做完一轮，下一轮怎么改？</h3><p class="instruction">切换考核条件，观察流程在哪里结束。</p>
-  <div class="controls" role="group" aria-label="做完一轮，下一轮怎么改？"><button type="button" aria-pressed="true">只记录用时</button><button type="button" aria-pressed="false">也核对结果</button></div>
-  <svg class="graph" viewBox="0 0 384 121" role="img" aria-label="执行用时被记录"></svg>
-  <div class="result" aria-live="polite"><strong>执行用时被记录</strong><p>只知道做得快不快，问题是否解决还没有证据。</p></div>
+  <figure class="lab" data-demo="loop" data-state="1">
+  <h3>订单延期后，回复了就算办完吗？</h3><p class="instruction">同一笔订单，AI 都先回复客户「正在查」。切换两种做法，看团队接下来会做什么。</p>
+  <div class="controls" role="group" aria-label="订单延期后，回复了就算办完吗？"><button type="button" aria-pressed="false">只看回复速度</button><button type="button" aria-pressed="true">还查有没有新交期</button></div>
+  <svg class="graph" viewBox="0 0 384 139" role="img" aria-label="发现事情没办完，就改下一轮的做法"></svg>
+  <div class="result" aria-live="polite"><strong>发现事情没办完，就改下一轮的做法</strong><p>负责人查到客户还没拿到新交期。团队改了规则：确认新交期才算办完。以后遇到延期，AI 就按新规则跟进。</p></div>
   <figcaption>流程示意。</figcaption>
   </figure>
 </section>
@@ -203,7 +203,7 @@ summary{cursor:pointer;width:fit-content;padding:8px 1px;font-weight:700;color:#
 </main>
 <script>
 'use strict';
-const visuals = {"loop":{"title":"做完一轮，下一轮怎么改？","note":"切换考核条件，观察流程在哪里结束。","labels":["只记录用时","也核对结果"],"items":[["执行用时被记录","只知道做得快不快，问题是否解决还没有证据。"],["拿结果修正流程","查任务是否完成、哪里反复返工，再决定修改规则还是交接方式。"]]},"route":{"title":"一个入口，两件事各自推进","note":"按顺序切换四个阶段。","labels":["分派任务","并行处理","接收更正","回传状态"],"items":[["接单台分派任务","接单台记下第一件事的目标，办事员开始处理。"],["两件事同时推进","接单台受理下一件事，两位办事员各自保存进度。"],["更正交给原任务","系统判断更正与哪件事有关，更新它的办理要求。"],["任务状态回到同一入口","用户可以看到已经做了什么、依据在哪，以及哪些地方还要人确认。"]]},"gate":{"title":"同一个任务，可以给不同权限","note":"切换下一步动作，观察系统应该让它走到哪。","labels":["读取资料","对外承诺","依据冲突"],"items":[["在授权范围内查询","只读取获准使用的来源，并留下资料出处。"],["停在待批准","系统可以提出方案，由有权限的人决定是否送出。"],["暂停并发起人工核对","标出哪些信息互相冲突，请负责人处理。"]]},"time":{"title":"四小时净节省，可以怎么分？","note":"移动滑杆，分配给产出和其他用途。","items":[["每周 4 小时",""]]}};
+const visuals = {"loop":{"initial":1,"title":"订单延期后，回复了就算办完吗？","note":"同一笔订单，AI 都先回复客户「正在查」。切换两种做法，看团队接下来会做什么。","labels":["只看回复速度","还查有没有新交期"],"items":[["回得快，问题还没解决","系统记下回复用了多久，没追查客户有没有拿到新交期。下次遇到延期，还是按原规则处理。"],["发现事情没办完，就改下一轮的做法","负责人查到客户还没拿到新交期。团队改了规则：确认新交期才算办完。以后遇到延期，AI 就按新规则跟进。"]]},"route":{"title":"一个入口，两件事各自推进","note":"按顺序切换四个阶段。","labels":["分派任务","并行处理","接收更正","回传状态"],"items":[["接单台分派任务","接单台记下第一件事的目标，办事员开始处理。"],["两件事同时推进","接单台受理下一件事，两位办事员各自保存进度。"],["更正交给原任务","系统判断更正与哪件事有关，更新它的办理要求。"],["任务状态回到同一入口","用户可以看到已经做了什么、依据在哪，以及哪些地方还要人确认。"]]},"gate":{"title":"同一个任务，可以给不同权限","note":"切换下一步动作，观察系统应该让它走到哪。","labels":["读取资料","对外承诺","依据冲突"],"items":[["在授权范围内查询","只读取获准使用的来源，并留下资料出处。"],["停在待批准","系统可以提出方案，由有权限的人决定是否送出。"],["暂停并发起人工核对","标出哪些信息互相冲突，请负责人处理。"]]},"time":{"title":"四小时净节省，可以怎么分？","note":"移动滑杆，分配给产出和其他用途。","items":[["每周 4 小时",""]]}};
 
 const namespace = 'http://www.w3.org/2000/svg';
 const diagram = {
@@ -230,11 +230,22 @@ const diagram = {
   }
 };
 function feedback(svg, state) {
-  svg.append(diagram.edge('M100 45H142 M136 40L142 45L136 50 M236 45H278 M272 40L278 45L272 50',true),
-    diagram.edge('M329 66V89H55V67 M50 73L55 67L60 73',state===1));
-  svg.append(diagram.box(9,25,90,'设定任务',true),diagram.box(147,25,90,'执行任务',true),
-    diagram.box(285,25,90,state===1 ? '核对结果':'记录用时',state===1),
-    diagram.label(192,111,state===1 ? '用实际结果修流程' : '到这里，只记录了速度','small'));
+  const checksOutcome = state === 1;
+  svg.append(
+    diagram.edge('M124 42H134 M129 37L134 42L129 47 M247 42H257 M252 37L257 42L252 47',true),
+    diagram.box(14,22,110,'收到延期提醒',true),
+    diagram.box(137,22,110,'回复「在查」',true),
+    diagram.box(260,22,110,checksOutcome ? '新交期未确认' : '记录回复时间',true)
+  );
+  if (checksOutcome) {
+    svg.append(
+      diagram.edge('M315 62V103H299 M304 98L299 103L304 108',true),
+      diagram.box(94,83,202,'下次：确认交期才算办完',true),
+      diagram.edge('M94 103H69V65 M64 71L69 65L74 71',true)
+    );
+  } else {
+    svg.append(diagram.label(192,108,'流程结束 · 客户还没有新交期'));
+  }
 }
 function routing(svg, state) {
   svg.append(diagram.edge('M91 76H138 M132 71L138 76L132 81',true),
@@ -298,7 +309,7 @@ for (const demo of document.querySelectorAll('[data-demo]')) {
   }
   buttons.forEach((button,i)=>button.addEventListener('click',()=>show(i)));
   if(slider) slider.addEventListener('input',()=>show(Number(slider.value)));
-  show(slider ? Number(slider.value) : 0);
+  show(slider ? Number(slider.value) : (visuals[key].initial ?? 0));
 }
 
 </script>
